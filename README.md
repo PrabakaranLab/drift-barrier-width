@@ -22,7 +22,7 @@ Across evolutionary biology and comparative genomics, Ohta's nearly-neutral cond
 3. **Theorem 3 (Mutational Erasure Saddle-Node Fold):** In unidirectional mutation–selection balance with inactivation rate $U$ and $r = \bar{s}/U$, the equilibrium functional frequency $\hat{p}$ undergoes a saddle-node fold for dominant inactivating alleles ($h > 2/3$) at $r_{\mathrm{fold}} = 4(2h-1)/h^2$, smoothed by finite-$N_e$ drift and reversion to $\sim 0.355$ decades as $\theta_U = 4N_e U \to \infty$.
 
 4. **Theorem 4 (Deployment-Interval Ceiling):** For a conditionally expressed element of length $\ell$ deployed in a fraction $f = 1/T$ of generations with deployed advantage $1+s$ and inactivation rate $U = \ell \mu k$, evolutionary maintenance requires:
-   $$T \;<\; T_{\max} \;=\; \min\left\{\,2N_e\ln(1+s),\ \ln(1+s)/(2\ell\mu k)\,\right\}$$
+   $$T < T_{\max} = \min\left(\,2N_e\ln(1+s),\ \frac{\ln(1+s)}{2\ell\mu k}\,\right)$$
    calibrated by event-driven Wright–Fisher simulation to $0.400 \pm 0.004$ of its analytic value ($\sim 77$ generations, or $\sim 2{,}100$ years, in humans at $s = 1\%$).
 
 ---
