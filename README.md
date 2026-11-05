@@ -13,7 +13,7 @@ Across evolutionary biology and comparative genomics, Ohta's nearly-neutral cond
 
 ### Key Theoretical & Empirical Results
 
-1. **Theorem 1 (Universal Two-Sided Width Bound):** For any one-locus diffusion governed by a single scalar selection parameter $\alpha = 2N_e \sigma$ with frequency-dependence function $g(x)$ satisfying $\bar{g} = \int_0^1 g(x)\,dx > 0$ and $g_{\max} = \operatorname*{ess\,sup} g < \infty$, convexity confines the $10\text{--}90\%$ transition in realised constraint $\omega(\alpha)$ to:
+1. **Theorem 1 (Universal Two-Sided Width Bound):** For any one-locus diffusion governed by a single scalar selection parameter $\alpha = 2N_e \sigma$ with frequency-dependence function $g(x)$ satisfying $\bar{g} = \int_0^1 g(x)\,dx > 0$ and $g_{\max} = \mathrm{ess\,sup}\, g < \infty$, convexity confines the $10\text{--}90\%$ transition in realised constraint $\omega(\alpha)$ to:
    $$1.3395 - \log_{10}\!\left(\frac{g_{\max}}{\bar{g}}\right) \;\le\; W_{10\text{--}90} \;\le\; 1.3395\text{ decades}$$
    Across the biologically standard class ($0 \le h \le 1$, haploid or diploid, multiplicative or additive fitness, conservative population structure, and linked background selection), $W_{10\text{--}90}$ is confined to **$0.862\text{--}1.340$ decades** ($1.2418$ decades, or a $17.5$-fold window, for semidominance $h = 1/2$).
 
