@@ -1,8 +1,8 @@
 #!/usr/bin/env python3
 """
 wf_simulator.py -- Event-driven Wright-Fisher simulator and analytical quadrature
-for "The drift barrier is a fade, not a switch: how wide a selection threshold
-must be, and what that costs the idea of a genomic archive" (Sudhakaran Prabakaran).
+for "Quantitative Width Bounds, Bifurcation Regimes, and Evolutionary Memory Limits
+of Nearly Neutral Selection" (Sudhakaran Prabakaran).
 
 Implements:
   1. Exact numerical quadrature and Brent root-finding for transition widths

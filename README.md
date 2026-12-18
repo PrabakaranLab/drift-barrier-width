@@ -1,6 +1,6 @@
-# The drift barrier is a fade, not a switch: how wide a selection threshold must be, and what that costs the idea of a genomic archive
+# Quantitative Width Bounds, Bifurcation Regimes, and Evolutionary Memory Limits of Nearly Neutral Selection
 
-**Author:** Sudhakaran Prabakaran (NonExomics, Inc. & Northeastern University)  
+**Author:** Sudhakaran Prabakaran (Northeastern University & NonExomics, Inc.)  
 **Correspondence:** `s.prabakaran@northeastern.edu`
 
 ---
@@ -9,7 +9,7 @@
 
 Across evolutionary biology and comparative genomics, Ohta's nearly-neutral condition ($2N_e s > 1$) is routinely invoked as a dividing line separating functional sequences maintained by natural selection from neutrally decaying DNA. This repository contains the theoretical quadrature scripts, event-driven Wright–Fisher simulator, figure-generation scripts, and computed transition-width tables accompanying the manuscript:
 
-> **The drift barrier is a fade, not a switch: how wide a selection threshold must be, and what that costs the idea of a genomic archive**
+> **Quantitative Width Bounds, Bifurcation Regimes, and Evolutionary Memory Limits of Nearly Neutral Selection**
 
 ### Key Theoretical & Empirical Results
 
